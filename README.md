@@ -26,8 +26,8 @@ Aplikasi web **Toko Online Sederhana** yang dibangun menggunakan **Laravel 13**,
 
 1. **Clone repository**
    ```bash
-   git clone https://github.com/username/Tokoonline-.git
-   cd Tokoonline-
+   git clone https://github.com/rizqyhisyam/tokoonlinemms.git
+   cd tokoonlinemms
    ```
 
 2. **Install dependensi PHP**
